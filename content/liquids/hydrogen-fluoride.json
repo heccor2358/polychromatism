@@ -1,0 +1,9 @@
+{
+	"type": "liquid",
+	"gas": true,
+	"name": "hydrogen fluoride",
+	"explosiveness": 0.3,
+	"vaporEffect": "vapor",
+	"color": "dfdfdf",
+	"research": "fluorite"
+}

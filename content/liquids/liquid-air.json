@@ -4,4 +4,5 @@
 	"name": "liquid air",
 	"temperature": 0,
 	"color": "DEFFF6"
+	"hidden": true
 }

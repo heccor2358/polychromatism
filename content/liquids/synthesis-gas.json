@@ -9,5 +9,6 @@
 	"boilPoint": 0.1,
     "vaporEffect": "vapor",
 	"color": "454545",
-	"research": "methane"
+	//"research": "methane",
+	"hidden": true
 }
