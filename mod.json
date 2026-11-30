@@ -2,7 +2,7 @@
 	"name": "polychromatism",
 	"displayName": "Polychromatism - Rutile Update",
 	"author": "[cyan[]]heccor",
-	"version": "0.3.1",
+	"version": "0.3.2",
 	"description": "this mod is in development. 
 [gray[]]forgot to mention that it's not intended to be playable outside of sandbox until release of 1.0.0",
     "repo": "heccor2358/polychromatism",
@@ -15,9 +15,13 @@
         "sodium-hydroxide",
         "bauxite",
         "alumina", 
+        "fluorspar",
         "nickel",
         "monel-alloy",
+        "sulfur",
         "halite",
+        "dolomite",
+        "dolime",
         "magnesium",
         "potassium",
         "boron",
@@ -45,6 +49,8 @@
         "monel-alloy-forge", 
         "brine-mixer", 
         "brine-separator", 
+        "dolomite-kiln",
+        "dolime-reductor",
         "air-distiller", 
         "copper-oxidizer", 
         "ferrochromium-smelter", 
@@ -67,8 +73,10 @@
         "rutile-chlorinator",
         "titanium-reductor",
         "magnesium-chloride-electrolyzer",
+        "fluorspar-acidifier",
         
         "carbon-dioxide",
+        "carbon-monoxide",
         "slaked-lime",
         "steam",
         "air",
@@ -76,7 +84,6 @@
         "oxygen",
         "argon",
         "methane",
-        "synthesis-gas",
         "ammonia",
         "ammonium-chloride",
         "hydrogen-sulfide",
@@ -84,7 +91,8 @@
         "sulfuric-acid",
         "hydrogen-chloride",
         "chlorine",
-        "titanium-tetrachloride"
+        "titanium-tetrachloride",
+        "hydrogen-fluoride"
     ], 
 	"minGameVersion": "160.3"
 }
