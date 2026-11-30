@@ -1,0 +1,41 @@
+{
+  "name": "dolomite kiln",
+  "type": "genericCrafter",
+  "health": 160,
+  "size": 2,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "requirements": [
+    "copper/30",
+    "alumina/25",
+    "graphite/25",
+    "metaglass/10"
+  ],
+  "craftTime": 80,
+  "consumes": {
+    "power": 0.6,
+    "items": {
+      "items": [
+        "dolomite/2"
+      ]
+    }
+  },
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "drawFlame"
+      }
+    ]
+  },
+  "ambientSound": "loopSmelter",
+  "category": "crafting",
+  "outputItem": "dolime/2",
+  "outputLiquid": "carbon-dioxide/0.6",
+  "ignoreLiquidFullness": true,
+  "research": "bauxite-refiner"
+}

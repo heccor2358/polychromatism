@@ -1,0 +1,28 @@
+{
+  "name": "dolime reductor",
+  "type": "genericCrafter",
+  "health": 160,
+  "size": 2,
+  "hasPower": true,
+  "hasItems": true,
+  "requirements": [
+    "lead/35",
+    "graphite/35",
+    "silicon/20",
+    "fluorspar/20"
+  ],
+  "craftTime": 80,
+  "consumes": {
+    "power": 1.25,
+    "items": {
+      "items": [
+        "dolime/2",
+        "silicon/1"
+      ]
+    }
+  },
+  "ambientSound": "none",
+  "category": "crafting",
+  "outputItem": "magnesium/2",
+  "research": "dolomite-kiln"
+}

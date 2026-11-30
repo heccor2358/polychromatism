@@ -6,6 +6,8 @@
   "hasPower": true,
   "hasItems": false,
   "hasLiquids": true,
+  "rotate": true,
+  "rotateDraw": false,
   "requirements": [
     "graphite/50",
     "silicon/75",
@@ -16,11 +18,6 @@
   "craftTime": 120,
   "consumes": {
     "power": 2,
-    "items": {
-      "items": [
-        "coal/1"
-      ]
-    },
     "liquids": [
       {
         "liquid": "steam",
@@ -68,6 +65,10 @@
   },
   "ambientSound": "loopSteam",
   "category": "crafting",
-  "outputLiquid": "synthesis-gas/0.8",
+  "liquidOutputDirections": [0, 1],
+  "outputLiquids": [
+    "hydrogen/1.2",
+    "carbon-monoxide/0.4"
+  ],
   "research": "methane-collector"
 }

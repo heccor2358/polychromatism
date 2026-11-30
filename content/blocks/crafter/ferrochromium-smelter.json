@@ -24,6 +24,7 @@
   },
   "category": "crafting",
   "outputItem": "ferrochromium/2",
+  "outputLiquid": "carbon-monoxide/0.5",
   "drawer": {
     "type": "DrawMulti",
     "drawers": [

@@ -65,5 +65,6 @@
     ]
   },
   "ambientSound": "loopMachine2",
-  "research": "brine-mixer"
+  "research": "brine-mixer",
+  "buildVisibility": "debugOnly"
 }

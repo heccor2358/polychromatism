@@ -1,0 +1,36 @@
+{
+  "name": "fluorspar acidifier",
+  "type": "genericCrafter",
+  "health": 210,
+  "size": 3,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "requirements": [
+    "graphite/120",
+    "lead/75",
+    "chromo-nickel-alloy/50",
+    "monel-alloy/45",
+    "titanium/100",
+    "metaglass/125",
+    "silicon/75"
+  ],
+  "craftTime": 60,
+  "consumes": {
+    "power": 2.4,
+    "items": {
+      "items": [
+        "fluorspar/1"
+      ],
+    },
+    "liquid": {
+      "liquid": "sulfuric-acid",
+      "amount": 0.3
+    }
+  },
+  "category": "crafting",
+  //"outputItem": "calcium-sulfate/2",
+  "outputLiquid": "hydrogen-fluoride/0.3",
+  "ambientSound": "loopSteam",
+  "research": "titanium-reductor"
+}

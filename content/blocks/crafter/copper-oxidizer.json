@@ -14,16 +14,15 @@
   ],
   "craftTime": 90,
   "consumes": {
-    "power": 0.8,
+    "power": 1.5,
     "items": {
       "items": [
-        "copper/3",
-        "coal/1"
+        "copper/3"
       ]
     },
     "liquid": {
       "liquid": "air",
-      "amount": 0.1
+      "amount": 0.2
     }
   },
   "drawer": {

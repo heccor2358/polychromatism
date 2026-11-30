@@ -8,7 +8,7 @@
   "hasLiquids": true,
   "requirements": [
     "graphite/40",
-    "nickel/40",
+    "alumina/40",
     "chromo-nickel-alloy/25",
     "silicon/50",
     "metaglass/25"
