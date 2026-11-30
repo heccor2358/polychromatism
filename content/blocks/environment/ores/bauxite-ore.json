@@ -3,5 +3,7 @@
 	"type": "oreBlock",
 	"variants": 3,
 	"oreDefault": true,
+	"oreScale": 46.58,
+	"oreThreshold": 0.89,
 	"itemDrop": "bauxite"
 }

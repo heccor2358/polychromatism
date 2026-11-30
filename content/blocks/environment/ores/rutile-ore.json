@@ -2,5 +2,8 @@
 	"name": "rutile ore",
 	"type": "oreBlock",
 	"variants": 3,
+	"oreDefault": true,
+	"oreScale": 24.9,
+	"oreThreshold": 0.86,
 	"itemDrop": "rutile"
 }

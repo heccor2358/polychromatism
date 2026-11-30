@@ -3,5 +3,7 @@
 	"type": "oreBlock",
 	"variants": 3,
 	"oreDefault": true,
+	"oreScale": 86.73,
+	"oreThreshold": 0.91,
 	"itemDrop": "chromite"
 }

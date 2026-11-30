@@ -3,5 +3,6 @@
 	"type": "oreBlock",
 	"variants": 3,
 	"oreDefault": true,
+	"oreThreshold": 0.83,
 	"itemDrop": "nickel"
 }
