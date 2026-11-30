@@ -1,8 +1,7 @@
 {
   "name": "fluorspar", 
   "color": "9A5FB9",
-  "hardness": 3,
+  "hardness": 2,
   "explosiveness": 1.25,
-  "research": "titanium",
-  "hidden": true
+  "research": "lead"
 }
