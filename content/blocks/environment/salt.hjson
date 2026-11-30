@@ -2,6 +2,7 @@ variants: 0
 attributes: {
   water: -0.3
   oil: 0.3
+  sulfur: 1
 }
 itemDrop: halite
 playerUnmineable: true

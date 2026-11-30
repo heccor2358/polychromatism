@@ -1,0 +1,8 @@
+{
+  "name": "phosphorite",
+  "type": "floor",
+  "variants": 6,
+  "mapColor": "56744C"
+  "wall": "phosphorite-wall",
+  //"itemDrop": "phosphate-rock"
+}
