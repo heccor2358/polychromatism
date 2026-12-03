@@ -31,7 +31,41 @@
        }
     ]
   },
-  "ambientSound": "loopMachine2",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-bottom",
+      },
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "water",
+      },
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "carbon-monoxide",
+      },
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "hydrogen-sulfide",
+      },
+      {
+        "type": "DrawRegion",
+        "suffix": "-rotator",
+        "spinSprite": true,
+        "rotateSpeed": 3,
+      },
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawRegion",
+        "suffix": "-cap",
+      },
+    ]
+  },
+  "ambientSound": "loopMachineSpin",
   "category": "crafting",
   "outputItem": "limestone/1",
   "outputLiquid": "hydrogen-sulfide/0.2",
